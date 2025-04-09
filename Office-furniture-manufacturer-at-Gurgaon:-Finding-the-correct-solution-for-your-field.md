@@ -20,23 +20,23 @@ There are many advantages to choose a local manufacturer for your office furnitu
 
 When selecting the office furniture manufacturer, there are some major factors to consider:
 
-****Product diversity and adaptation:
+**** Product diversity and adaptation:
 
 Different offices have different requirements. Whether you need ergonomic furniture for employee comfort or stylish design for a customer-facing environment, it is necessary to find a manufacturer that offers a variety of options. Adaptation is also an important factor, as each office has unique space requirements. Look for the manufacturers who provide an analog solution.
 
-****Material quality:
+**** Material quality:
 
 The durability and longevity of office furniture are important ideas. Choose manufacturers who use high quality materials such as solid wood, metal, or premium fabrics that ensure that your furniture will ensure this. The furniture made with the material content can quickly wear down, resulting in unnecessary replacement cost.
 
-****Ergonomics:
+**** Ergonomics:
 
 Ergonomic furniture promotes the welfare of the employee and increases productivity. Look for manufacturers who are designed to reduce stress and improve currency. Ergonically designed furniture ensures that your employees are comfortable throughout the working day.
 
-****Stability:
+**** Stability:
 
 Since more businesses are becoming environmentally aware, selecting for durable office furniture is a smart option. Many manufacturers now provide environmentally friendly materials, such as the rehabilitated wood, recycled plastic and low emissions. The selection of permanent furniture not only supports green practices, but can also increase your company's image as an environmentally responsible business.
 
-****Customer service and support:
+**** Customer service and support:
 
 Look for manufacturers who provide excellent customer service. This includes pre-selling counseling, post-sales support and an easy-to-navigate return or exchange policy. An responsible customer service team can help solve any issue arising during the purchase process and installation.
 
